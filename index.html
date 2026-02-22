@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santiago Web - Simulador</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: #333;
+    color: white;
+  }
+  .menu {
+    background: #111;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+  }
+  .menu button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #667eea;
+    color: white;
+  }
+  .menu button:hover {
+    background: #5563c1;
+  }
+  .simulador {
+    width: 100%;
+    height: calc(100% - 50px); /* pantalla completa menos menu */
+  }
+  .simulador iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="menu">
+  <button onclick="abrirYouTube()">YouTube</button>
+  <button onclick="abrirInstagram()">Instagram</button>
+</div>
+
+<div class="simulador" id="simulador">
+  <p style="text-align:center; margin-top:50px;">Presiona un botón para abrir YouTube o Instagram aquí</p>
+</div>
+
+<script>
+function abrirYouTube() {
+  document.getElementById("simulador").innerHTML =
+    '<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>';
+}
+
+function abrirInstagram() {
+  document.getElementById("simulador").innerHTML =
+    '<iframe src="https://www.instagram.com/p/CC9xyz/embed" allowfullscreen></iframe>';
+}
+</script>
+
+</body>
+</html>
